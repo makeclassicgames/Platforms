@@ -1,5 +1,8 @@
 # Físicas de Videojuegos: Plataformas
 
+<img width="640" height="448" alt="imagen" src="https://github.com/user-attachments/assets/697fe5f2-1b7d-4357-ae78-4b3db2b57204" />
+
+
 Este es un ejemplo de un juego de plataformas básico utilizando el motor de físicas de raylib. El jugador puede moverse a la izquierda y derecha, así como saltar. El mapa está compuesto por tiles que representan el suelo y las paredes, y el jugador colisiona con ellos correctamente.
 
 El código se encuentra en `src/main.c` y se puede compilar utilizando el Makefile incluido. Asegúrate de tener raylib instalado y configurado correctamente para compilar el proyecto.
